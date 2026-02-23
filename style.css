@@ -1,0 +1,164 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: 'Poppins', sans-serif;
+	background: #f5f7fa;
+	line-height: 1.6;
+}
+
+header {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background: #0f172a;
+	color: white;
+	padding: 15px 40px;
+}
+
+.nav-list {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+.nav-list a {
+	color: white;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.nav-list a:hover {
+	color: #38bdf8;
+}
+
+main {
+	padding: 130px 40px 40px;
+}
+
+section {
+	margin-bottom: 60px;
+}
+
+.about-container {
+	display: flex;
+	gap: 30px;
+	align-items: center;
+}
+
+figure img {
+	width: 200px;
+	border-radius: 12px;
+	border: 3px solid #38bdf8;
+}
+
+.skills-list {
+	list-style: square;
+	margin-left: 20px;
+}
+
+.projects-container {
+	display: flex;
+	gap: 20px;
+	justify-content: center;
+}
+
+.project-card {
+	background: white;
+	padding: 20px;
+	width: 280px;
+	border-radius: 12px;
+	border: 1px solid #ddd;
+	box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+	transition: 0.3s;
+}
+
+.project-card:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+#searchBar {
+	padding: 12px 18px;
+	margin-bottom: 25px;
+	width: 320px;
+	border: 2px solid #cbd5e1;
+	border-radius: 25px;
+	font-size: 15px;
+	font-family: 'Poppins', sans-serif;
+	transition: all 0.3s ease;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+#searchBar:focus {
+	border-color: #38bdf8;
+	outline: none;
+	box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
+	transform: scale(1.02);
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background: white;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+	padding: 12px;
+	border: 1px solid #ddd;
+	text-align: center;
+}
+
+th {
+	background: #0f172a;
+	color: white;
+}
+
+tr:hover {
+	background: #f1f5f9;
+}
+
+form {
+	max-width: 400px;
+	display: flex;
+	flex-direction: column;
+}
+
+input,
+textarea {
+	padding: 12px;
+	margin-bottom: 15px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+}
+
+input:focus,
+textarea:focus {
+	border-color: #38bdf8;
+	outline: none;
+}
+
+button {
+	padding: 12px;
+	background: #38bdf8;
+	color: white;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #0284c7;
+}
+
+footer {
+	text-align: center;
+	padding: 20px;
+	background: #0f172a;
+	color: white;
+}
